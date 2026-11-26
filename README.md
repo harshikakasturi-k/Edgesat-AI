@@ -5,7 +5,7 @@ A compact EuroSAT RGB land-cover classifier with a second head for recognizing s
 # What is included
 
 - Training, data, model, and prediction scripts.
-- Colab notebook and its source ZIP for the organizer’s execution workflow.
+- Colab notebook and its source ZIP for the organizer execution workflow.
 - Both measured Colab checkpoints, TorchScript exports, split manifest, and JSON results.
 - `SUBMISSION_REPORT.md` with honest target comparisons and `CODE_WALKTHROUGH.md` explaining the flow.
 
